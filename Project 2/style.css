@@ -1,0 +1,234 @@
+/* html {
+    background-color: #FC5E55;
+} */
+
+body {
+    background-image: url(images/background\ image.jpg);
+    color: white;
+    font-size: 1.25rem;
+
+
+}
+
+.container {
+    width: 1024px;
+    min-height: 300px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+header {
+    min-height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    border-bottom: 1px solid lightgrey;
+
+}
+
+.logo {
+    width: 50px;
+    height: auto;
+}
+
+
+main {
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+
+
+
+}
+
+.main2 {
+    min-height: 300px;
+    padding-top: 20px;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    padding-top: 20px;
+}
+
+.card1 {
+    background-image: url(images/image-card1.jpg);
+    background-size: cover;
+    background-position: bottom;
+    min-height: 250px;
+    width: 30%;
+    text-align: centers;
+
+
+}
+
+.card2 {
+    background-image: url(images/image-card2.jpg);
+    background-size: cover;
+    background-position: bottom;
+    min-height: 250px;
+    width: 30%;
+}
+
+.card3 {
+    background-image: url(images/image-card3.jpg);
+    background-size: cover;
+    background-position: bottom;
+    min-height: 250px;
+    width: 30%;
+}
+
+.heroebox1 {
+    width: 60%;
+
+}
+
+
+.heroebox2 {
+    width: 40%;
+
+}
+
+.heroebox2 img {
+    width: 100%;
+    padding-top: 20px;
+}
+
+h1 {
+    font-size: 2rem;
+    padding-bottom: 30px;
+    font-family: 'Roboto', sans-serif;
+}
+
+h2 {
+    font-size: 3rem;
+    font-family: 'Roboto', sans-serif;
+}
+
+
+p {
+    line-height: 1.5rem;
+    margin-bottom: 0.5rem;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.cards p {
+    font-size: 0.85rem;
+    line-height: 1.2rem;
+    margin: 30px 30px 20px 30px;
+    color: whitesmoke;
+
+}
+
+i {
+    font-size: 4rem;
+    padding-top: 30px;
+}
+
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+.mybutton {
+    background-color: white;
+    color: #FC5E55;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding: 11px 25px;
+    border-radius: 6px;
+    box-shadow: 5px 5px black;
+}
+
+.mybutton:hover {
+    background-color: rgb(81, 185, 107);
+}
+
+a.mybutton {
+    display: inline-block;
+    margin-top: 20px;
+}
+
+nav a.mybutton {
+    margin-left: 30px;
+}
+
+.navbutton {
+    border: 1px solid white;
+    padding: 11px 25px;
+    display: inline-block;
+    position: relative;
+
+}
+
+.testimonial {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-bottom: 100px;
+}
+
+.tbox {
+    border: 1px solid white;
+    width: 47%;
+    padding: 50px;
+    box-sizing: border-box;
+    margin-top: 20px;
+}
+
+.dropdown {
+    display: none;
+    position: absolute;
+    z-index: 1;
+    padding-top: 20px;
+    text-align: center;
+
+}
+
+.navbutton:hover .dropdown {
+    display: block;
+}
+
+.dropdown .navbutton {
+    width: 120px;
+    background-color: white;
+}
+
+.dropdown .navbutton a {
+    color: #FC5E55;
+}
+
+.inputwrapper {
+    margin-bottom: 20px;
+}
+
+input[type=text],
+input[type=email],
+textarea {
+    padding: 12px 20px;
+    width: 40%;
+    font-family: 'Roboto', sans-serif;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+.newline {
+    display: block;
+    padding: 20px 10px;
+}
+
+.margin-right-a {
+    margin-right: 20px;
+}
+
+input[type=radio] {
+    margin-right: 10px;
+}
+
+form {
+    padding: 40px 0px;
+}
